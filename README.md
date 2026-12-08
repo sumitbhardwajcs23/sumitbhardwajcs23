@@ -1,5 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0A1320,50:18304D,100:FFB347&height=190&section=header&text=SUMIT%20BHARDWAJ&fontSize=48&fontColor=DCE8F7&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20%26%20BACKEND&descSize=14&descColor=4FD8FF&descAlignY=60)
-
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0A1320,50:18304D,100:FFB347&height=190&section=header&text=SUMIT%20BHARDWAJ&fontSize=48&fontColor=DCE8F7&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20%2F%20BACKEND&descSize=14&descColor=4FD8FF&descAlignY=60)
 <div align="center">
 
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=IBM+Plex+Mono&weight=500&size=17&duration=3000&pause=1000&color=4FD8FF&center=true&vCenter=true&width=650&lines=Initializing+developer+profile...;Backend+Engineering+%7C+API+Integration;Building+Scalable+Digital+Products;Creator+of+AIRVIX;Think.+Build.+Engineer.)
